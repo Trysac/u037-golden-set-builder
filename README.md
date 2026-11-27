@@ -1,7 +1,6 @@
 # golden-set-builder
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-golden-set-builder)](https://pypi.org/project/trysac-golden-set-builder/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-golden-set-builder)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u037-golden-set-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u037-golden-set-builder/actions/workflows/ci.yml)
 
 Build golden evaluation datasets from production JSONL logs: dedup, regex PII scrubbing with typed placeholders, seeded stratified sampling, annotation files.
@@ -12,10 +11,12 @@ The best evaluation cases come from real traffic, but production logs contain pe
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-golden-set-builder
+pip install "git+https://github.com/Trysac/u037-golden-set-builder"
 # or
-uv add trysac-golden-set-builder
+uv add "git+https://github.com/Trysac/u037-golden-set-builder"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
